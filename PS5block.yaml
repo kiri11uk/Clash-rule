@@ -1,9 +1,9 @@
 # NAME: PS5block
 # AUTHOR: kiri11uk
 # REPO: https://github.com/kiri11uk/Clash-rule
-# UPDATED: 2026-05-08 09:16:56
-# DOMAIN-SUFFIX: 31
-# TOTAL: 31
+# UPDATED: 2026-12-18 10:06:56
+# DOMAIN-SUFFIX: 82
+# TOTAL: 82
 payload:
   - DOMAIN-SUFFIX,a01.cdn.update.playstation.org.edgesuite.net
   - DOMAIN-SUFFIX,a192.d.akamai.net
@@ -11,7 +11,6 @@ payload:
   - DOMAIN-SUFFIX,api-p014.ribob01.net
   - DOMAIN-SUFFIX,apicdn-p014.ribob01.net
   - DOMAIN-SUFFIX,artcdnsecure.ribob01.net
-  - DOMAIN-SUFFIX,artcdnsecure.ribob01.netapi-p014.ribob01.net
   - DOMAIN-SUFFIX,asm.np.community.playstation.net
   - DOMAIN-SUFFIX,get.net.playstation.net
   - DOMAIN-SUFFIX,playstation.sony.akadns.net
@@ -36,3 +35,55 @@ payload:
   - DOMAIN-SUFFIX,dsa01.ps5.update.playstation.net
   - DOMAIN-SUFFIX,sgst.prod.dl.playstation.net
   - DOMAIN-SUFFIX,gs2.ww.prod.dl.playstation.net
+  - DOMAIN-SUFFIX,dau01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,dbr01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,dcn01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,deu01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,dhk01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,djp01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,dkr01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,dmx01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,dru01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,dsa01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,dtw01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,duk01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,dus01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fau01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fbr01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fcn01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,feu01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fhk01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fjp01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fkr01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fmx01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fru01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fsa01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,ftw01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fuk01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,fus01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,hau01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,hbr01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,hcn01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,heu01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,hhk01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,hjp01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,hkr01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,hmx01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,hru01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,hsa01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,htw01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,huk01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,hus01.ps4.update.playstation.net
+  - DOMAIN-SUFFIX,ps4-eb.ww.np.dl.playstation.net
+  - DOMAIN-SUFFIX,ps4updptl.eu.np.community.playstation.net
+  - DOMAIN-SUFFIX,ps4updptl.jp.sp-int.community.playstation.net
+  - DOMAIN-SUFFIX,ps4.updptl.sp-int.community.playstation.net
+  - DOMAIN-SUFFIX,ps4-system.sec.np.dl.playstation.net
+  - DOMAIN-SUFFIX,event.api.np.km.playstation.net
+  - DOMAIN-SUFFIX,ps4updptl.uk.np.community.playstation.net
+  - DOMAIN-SUFFIX,static-resource.np.community.playstation.net
+  - DOMAIN-SUFFIX,csla.np.community.playstation.net
+  - DOMAIN-SUFFIX,fswitch.dl.playstation.net
+  - DOMAIN-SUFFIX,rnps-crl.dl.playstation.net
+  - DOMAIN-SUFFIX,playstation.com
+  - DOMAIN-SUFFIX,crepo.ww.dl.playstation.net
